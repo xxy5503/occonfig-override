@@ -1,6 +1,6 @@
 proxy-providers:
   SubStore:
-    url: "http://10.89.1.173:3001/2cXaAxRGfddmGz2yx1wA/download/collection/ALL?target=ClashMeta"
+    url: "http://10.89.1.173:3001/2cXaAxRGfddmGz2yx1wA/download/collection/ALL?target=sing-box"
     type: http
     interval: 86400
     health-check:
